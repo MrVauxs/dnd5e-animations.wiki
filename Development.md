@@ -15,6 +15,6 @@ You now have a ready to be submitted copy of the Autorecognition File. You can e
 There you can copy paste the contents of the files and then create a Pull Request.
 
 ## How do I modify an existing effect?
-**You need Debug mode enabled for this.**
+**You need Debug mode enabled, you can find it in the D&D5e Animations module settings.**
 
 https://files.catbox.moe/j0axnr.mp4
