@@ -1,6 +1,6 @@
 # How to contribute animations to the module?
 
-The below video shows how to create a new animation and then export it using a pre-made macro to your module folder.
+The below video shows how to create a new animation and then export it using a pre-made macro to your Foundry data folder.
 
 https://files.catbox.moe/2szruf.mp4
 
