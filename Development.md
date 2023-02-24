@@ -15,5 +15,6 @@ You now have a ready to be submitted copy of the Autorecognition File. You can e
 There you can copy paste the contents of the files and then create a Pull Request.
 
 ## How do I modify an existing effect?
+**You need Debug mode enabled for this.**
 
 https://files.catbox.moe/j0axnr.mp4
